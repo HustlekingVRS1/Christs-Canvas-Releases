@@ -1,7 +1,8 @@
 {
   "minimumBuild": 2,
-  "latestBuild": 15,
-  "latestVersion": "1.10.1",
+  "latestBuild": 16,
+  "latestVersion": "1.11.0",
   "apkUrl": "https://play.google.com/store/apps/details?id=com.jr.christscanvas",
-  "releaseNotes": "Admin+ can set a shared Street line width for everyone (2–7 px; default is today's width, so lines can only be made thinner)."
+  "releaseNotes": "Map appearance and the Activity log are Admin+ only. Tapping a log entry jumps to that shape, person, setting, or message."
 }
+
